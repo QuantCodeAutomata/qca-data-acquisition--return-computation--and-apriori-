@@ -1,0 +1,80 @@
+{
+  "gold": {
+    "results": [
+      {
+        "fee": 0.002,
+        "fee_pct": 0.2,
+        "final_value": 540.6545255153563,
+        "return_pct": 8.130905103071267
+      },
+      {
+        "fee": 0.004,
+        "fee_pct": 0.4,
+        "final_value": 521.3397467863932,
+        "return_pct": 4.267949357278644
+      },
+      {
+        "fee": 0.006,
+        "fee_pct": 0.6,
+        "final_value": 502.66871717243043,
+        "return_pct": 0.5337434344860866
+      },
+      {
+        "fee": 0.008,
+        "fee_pct": 0.8,
+        "final_value": 484.6211121483871,
+        "return_pct": -3.0757775703225776
+      },
+      {
+        "fee": 0.01,
+        "fee_pct": 1.0,
+        "final_value": 467.17721118865745,
+        "return_pct": -6.564557762268509
+      },
+      {
+        "fee": 0.012,
+        "fee_pct": 1.2,
+        "final_value": 450.3178809745636,
+        "return_pct": -9.936423805087282
+      }
+    ],
+    "monotone": true,
+    "breakeven_fee_pct": 0.6295741974503002
+  },
+  "bitcoin": {
+    "results": [
+      {
+        "fee": 0.015,
+        "fee_pct": 1.5,
+        "final_value": 328.1560625518969,
+        "return_pct": -34.368787489620615
+      },
+      {
+        "fee": 0.02,
+        "fee_pct": 2.0,
+        "final_value": 324.81116098089893,
+        "return_pct": -35.037767803820216
+      },
+      {
+        "fee": 0.025,
+        "fee_pct": 2.5,
+        "final_value": 321.48328703251104,
+        "return_pct": -35.70334259349779
+      },
+      {
+        "fee": 0.03,
+        "fee_pct": 3.0,
+        "final_value": 318.17244062679276,
+        "return_pct": -36.36551187464145
+      },
+      {
+        "fee": 0.035,
+        "fee_pct": 3.5,
+        "final_value": 314.87862168421304,
+        "return_pct": -37.02427566315739
+      }
+    ],
+    "monotone": true,
+    "breakeven_fee_pct": -24.601328813598975
+  }
+}
